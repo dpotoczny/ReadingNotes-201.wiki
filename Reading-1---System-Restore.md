@@ -1,0 +1,1 @@
+All of us have had the experience of losing work when we forgot to save. As we work with computers, we have the tools to save before trying solutions. I expect we have to build creating save games into our work regimen. But it's good to know that it's always possible to revert to a version that worked.
